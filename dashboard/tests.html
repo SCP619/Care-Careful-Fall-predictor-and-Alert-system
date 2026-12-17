@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SafeStep 7 — tests</title>
+  <link rel="stylesheet" href="css/app.css">
+  <style>
+    body { padding: 24px; max-width: 980px; margin: 0 auto; }
+    .sum { font-size: 18px; font-weight: 800; padding: 10px 14px; border-radius: 8px; }
+    .sum.ok { background: var(--low-bg); color: var(--low); } .sum.bad { background: var(--high-bg); color: var(--high); }
+    section { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 10px 16px; margin: 10px 0; }
+    section.bad { border-left: 6px solid var(--high); } section.ok { border-left: 6px solid #2E8B57; }
+    li.bad { color: var(--high); font-weight: 700; } li { font-size: 13.5px; }
+    iframe { width: 1px; height: 1px; opacity: 0; position: absolute; left: -10px; }
+  </style>
+</head>
+<body>
+  <div id="report">Running…</div>
+  <iframe id="appframe" src="index.html" title="App under test"></iframe>
+  <script src="js/frat.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/tests.js"></script>
+</body>
+</html>
